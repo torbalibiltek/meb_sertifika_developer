@@ -2,6 +2,8 @@
 
 ## Sertifika Probleminin Çözümü
 
+
+
 Burada meb bağlı okullarda github kullanırken oluşan sertifika hatasının çözümünü bulabilirsiniz.
 
 ## Git SSL Sertifikası Yapılandırması
