@@ -33,7 +33,7 @@ Eğer Git ile SSL bağlantı hatası alıyorsanız, sistemde bir sertifika eklem
 ### VsCode Ayarları
 Aşağıdaki resimdeki ayarları vscode üzerinden gerçekleştirin. Sonrasında vscode kullanarak uzak depoları kullanabilirsiniz.
 
-![Proje Resmi](https://github.com/torbalibiltek/okuldagithub/raw/main/vscodeayar.png)
+![Proje Resmi](https://github.com/torbalibiltek/meb_sertifika_developer/raw/main/vscodeayar.png)
 
 *Bu resim, vscode ile uzak depoya erişim için problemin çözümünü gösterir.*
 
@@ -49,3 +49,12 @@ git config --global user.email "torbalibiltek@gmail.com"
 ## Sonuç
 
 Hepsi bu kadar, iyi çalışmalar!
+
+# MEB Okulda Android Studio Sertifika Ayarları
+Öncelikle sisteminizde meb sertifikası kurulu olmalı. Fakat Android Studio için bu yeterli değildir.
+**Android Studio için Meb Sertifikasının çalışması için;**
+1- Aşağıdaki dosyayı depodan indirin.
+https://github.com/torbalibiltek/meb_sertifika_developer/raw/main/meb_sertifika_android_studio.bat
+2-İndirdiğiniz dosyayı çalıştırın
+3-Aşağıdaki ayarları Android Studio üzerinden yapın.
+
