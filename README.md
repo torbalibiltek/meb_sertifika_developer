@@ -56,5 +56,5 @@ Hepsi bu kadar, iyi çalışmalar!
 1- Aşağıdaki dosyayı depodan indirin.
 https://github.com/torbalibiltek/meb_sertifika_developer/raw/main/meb_sertifika_android_studio.bat
 2-İndirdiğiniz dosyayı çalıştırın
-3-Aşağıdaki ayarları Android Studio üzerinden yapın.
-
+3-Depodaki sertifika dosyasını indirin, Aşağıdaki ayarları Android Studio üzerinden yapın.
+![Proje Resmi](https://github.com/torbalibiltek/meb_sertifika_developer/raw/main/androidstudioayar.png)
