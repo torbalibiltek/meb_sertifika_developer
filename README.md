@@ -51,10 +51,17 @@ git config --global user.email "torbalibiltek@gmail.com"
 Hepsi bu kadar, iyi çalışmalar!
 
 # MEB Okulda Android Studio Sertifika Ayarları
+
 Öncelikle sisteminizde meb sertifikası kurulu olmalı. Fakat Android Studio için bu yeterli değildir.
-**Android Studio için Meb Sertifikasının çalışması için;**
+
+**Android Studio için Meb Sertifikasının çalışması için**:
+
 1- Aşağıdaki dosyayı depodan indirin.
+
 https://github.com/torbalibiltek/meb_sertifika_developer/raw/main/meb_sertifika_android_studio.bat
-2-İndirdiğiniz dosyayı çalıştırın
+
+2-İndirdiğiniz dosyayı çalıştırın.
+
 3-Depodaki sertifika dosyasını indirin, Aşağıdaki ayarları Android Studio üzerinden yapın.
+
 ![Proje Resmi](https://github.com/torbalibiltek/meb_sertifika_developer/raw/main/androidstudioayar.png)
